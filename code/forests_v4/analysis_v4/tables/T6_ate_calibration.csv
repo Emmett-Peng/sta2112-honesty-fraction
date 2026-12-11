@@ -1,0 +1,16 @@
+﻿block,method,ate_cover,ate_rmse,calib_power
+A,adaptive,0.951,0.059,0.943
+A,grf_tuned,0.951,0.059,0.949
+A,honest_f0.2,0.951,0.059,0.942
+A,honest_f0.5,0.951,0.059,0.948
+A,honest_f0.8,0.951,0.059,0.948
+B,adaptive,0.928,0.056,1.0
+B,grf_tuned,0.928,0.056,1.0
+B,honest_f0.2,0.926,0.056,1.0
+B,honest_f0.5,0.928,0.056,1.0
+B,honest_f0.8,0.928,0.056,1.0
+C,adaptive,0.952,0.067,0.999
+C,grf_tuned,0.952,0.067,1.0
+C,honest_f0.2,0.952,0.067,0.749
+C,honest_f0.5,0.952,0.067,1.0
+C,honest_f0.8,0.952,0.067,1.0

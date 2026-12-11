@@ -1,0 +1,21 @@
+﻿effect,δ,σ,best method,best depth,best MSE,adaptive best depth,honest q=0.5 best depth
+threshold,0.5,0.5,adaptive,2,0.0149,2,2
+threshold,1.5,0.5,adaptive,2,0.0207,2,2
+threshold,0.5,2.0,honest_q0.25,2,0.1965,2,2
+threshold,1.5,2.0,adaptive,2,0.2456,2,2
+interaction,0.5,0.5,adaptive,2,0.0275,2,2
+interaction,1.5,0.5,adaptive,2,0.0682,2,2
+interaction,0.5,2.0,honest_q0.25,2,0.2632,2,2
+interaction,1.5,2.0,adaptive,2,0.2998,2,2
+smooth_step,0.5,0.5,adaptive,2,0.0246,2,2
+smooth_step,1.5,0.5,adaptive,3,0.0568,3,4
+smooth_step,0.5,2.0,honest_q0.25,2,0.1823,2,2
+smooth_step,1.5,2.0,adaptive,2,0.278,2,2
+linear,0.5,0.5,adaptive,2,0.0369,2,3
+linear,1.5,0.5,adaptive,4,0.0996,4,5
+linear,0.5,2.0,honest_q0.25,2,0.1919,2,2
+linear,1.5,2.0,adaptive,2,0.3483,2,2
+smooth_interaction,0.5,0.5,adaptive,3,0.0463,3,3
+smooth_interaction,1.5,0.5,adaptive,5,0.1227,5,5
+smooth_interaction,0.5,2.0,honest_q0.25,2,0.2168,2,2
+smooth_interaction,1.5,2.0,adaptive,2,0.4399,2,2

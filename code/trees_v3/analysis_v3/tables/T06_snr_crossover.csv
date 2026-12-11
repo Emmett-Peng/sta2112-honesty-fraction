@@ -1,0 +1,6 @@
+﻿effect,"crossover SNR, q=0.25","crossover SNR, q=0.5","crossover SNR, q=0.75","crossover SNR, best q"
+threshold,1.2,1.8,< 0.062,2.3
+interaction,0.27,0.34,< 0.062,0.34
+smooth_step,1.2,1.2,< 0.062,1.4
+linear,1,0.76,< 0.062,1
+smooth_interaction,0.4,0.39,< 0.062,0.46
